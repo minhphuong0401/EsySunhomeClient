@@ -1,19 +1,19 @@
 {
-  "generatedAt": "2026-11-29T01:37:44.053218Z",
+  "generatedAt": "2026-11-29T10:37:44.286980Z",
   "dryRun": true,
   "vehicleSoc": 98.0,
-  "vehicleFetchedAt": "2026-11-29T01:37:43.914892Z",
+  "vehicleFetchedAt": "2026-11-29T10:37:44.146586Z",
   "consumption50km_kWhPer100km": 12.9,
   "minimumSoc": 20,
   "tomorrow": {
-    "date": "2026-11-29",
+    "date": "2026-11-30",
     "estimatedDistanceKm": 30,
     "socAfterOvernightCharge": 98.0,
     "socAfterDriving": 89.4
   },
   "overnight": {
     "decision": "no_charge",
-    "windowClosed": true,
+    "windowClosed": false,
     "start": null,
     "end": null,
     "currentA": null,
@@ -23,17 +23,48 @@
   },
   "daytime": {
     "window": {
-      "start": "2026-11-29T00:00:00Z",
-      "end": "2026-11-29T06:00:00Z"
+      "start": "2026-11-30T00:00:00Z",
+      "end": "2026-11-30T06:00:00Z"
     },
-    "decision": "no_charge",
+    "decision": "charge",
     "source": "forecast solar surplus after house and home battery",
-    "slots": [],
-    "energyFromSolar_kWh": 0,
-    "opportunityCost_AUD": 0.0,
-    "socAfterCharge": 98.0,
+    "slots": [
+      {
+        "start": "2026-11-30T02:30:00Z",
+        "end": "2026-11-30T03:00:00Z",
+        "currentA": 10,
+        "energyFromSolar_kWh": 1.15
+      },
+      {
+        "start": "2026-11-30T03:00:00Z",
+        "end": "2026-11-30T03:30:00Z",
+        "currentA": 11,
+        "energyFromSolar_kWh": 1.265
+      },
+      {
+        "start": "2026-11-30T03:30:00Z",
+        "end": "2026-11-30T04:00:00Z",
+        "currentA": 11,
+        "energyFromSolar_kWh": 1.265
+      },
+      {
+        "start": "2026-11-30T04:00:00Z",
+        "end": "2026-11-30T04:30:00Z",
+        "currentA": 7,
+        "energyFromSolar_kWh": 0.805
+      },
+      {
+        "start": "2026-11-30T04:30:00Z",
+        "end": "2026-11-30T05:00:00Z",
+        "currentA": 6,
+        "energyFromSolar_kWh": 0.69
+      }
+    ],
+    "energyFromSolar_kWh": 5.17,
+    "opportunityCost_AUD": 0.21,
+    "socAfterCharge": 99.8,
     "estimatedNextDayKm": 30,
-    "requiredSocForNextThreeDays": 48.1,
+    "requiredSocForNextThreeDays": 54.1,
     "remainingEnergyBeforeNextNight_kWh": 0
   },
   "warnings": []
