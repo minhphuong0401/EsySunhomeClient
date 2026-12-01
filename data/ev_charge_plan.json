@@ -1,15 +1,15 @@
 {
-  "generatedAt": "2026-11-30T23:37:39.465180Z",
+  "generatedAt": "2026-12-01T01:37:43.340281Z",
   "dryRun": true,
-  "vehicleSoc": 85.0,
-  "vehicleFetchedAt": "2026-11-30T23:37:39.342553Z",
-  "consumption50km_kWhPer100km": 14.1,
+  "vehicleSoc": 82.0,
+  "vehicleFetchedAt": "2026-12-01T01:37:43.225266Z",
+  "consumption50km_kWhPer100km": 13.8,
   "minimumSoc": 20,
   "tomorrow": {
     "date": "2026-12-01",
     "estimatedDistanceKm": 30,
-    "socAfterOvernightCharge": 85.0,
-    "socAfterDriving": 75.6
+    "socAfterOvernightCharge": 82.0,
+    "socAfterDriving": 72.8
   },
   "overnight": {
     "decision": "no_charge",
@@ -26,14 +26,45 @@
       "start": "2026-12-01T00:00:00Z",
       "end": "2026-12-01T06:00:00Z"
     },
-    "decision": "no_charge",
+    "decision": "charge",
     "source": "forecast solar surplus after house and home battery",
-    "slots": [],
-    "energyFromSolar_kWh": 0,
-    "opportunityCost_AUD": 0.0,
-    "socAfterCharge": 85.0,
+    "slots": [
+      {
+        "start": "2026-12-01T02:30:00Z",
+        "end": "2026-12-01T03:00:00Z",
+        "currentA": 11,
+        "energyFromSolar_kWh": 1.265
+      },
+      {
+        "start": "2026-12-01T03:00:00Z",
+        "end": "2026-12-01T03:30:00Z",
+        "currentA": 9,
+        "energyFromSolar_kWh": 1.035
+      },
+      {
+        "start": "2026-12-01T03:30:00Z",
+        "end": "2026-12-01T04:00:00Z",
+        "currentA": 8,
+        "energyFromSolar_kWh": 0.92
+      },
+      {
+        "start": "2026-12-01T04:00:00Z",
+        "end": "2026-12-01T04:30:00Z",
+        "currentA": 7,
+        "energyFromSolar_kWh": 0.805
+      },
+      {
+        "start": "2026-12-01T04:30:00Z",
+        "end": "2026-12-01T05:00:00Z",
+        "currentA": 7,
+        "energyFromSolar_kWh": 0.805
+      }
+    ],
+    "energyFromSolar_kWh": 4.83,
+    "opportunityCost_AUD": 0.19,
+    "socAfterCharge": 91.7,
     "estimatedNextDayKm": 38.0,
-    "requiredSocForNextThreeDays": 60.1,
+    "requiredSocForNextThreeDays": 59.3,
     "remainingEnergyBeforeNextNight_kWh": 0
   },
   "warnings": []
