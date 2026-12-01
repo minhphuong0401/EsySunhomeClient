@@ -1,10 +1,10 @@
 {
-  "photovoltaicPowerGenerationToday_kWh": 12.569,
-  "buyElectricityToday_kWh": 0.181,
-  "sellingElectricityToday_kWh": 0.67,
-  "totalConsumptionToday_kWh": 6.243,
-  "batterySoc_percent": 92,
-  "dailyBattCharge_kWh": 8.393,
-  "dailyBattDischarge_kWh": 2.934,
-  "mqttCurrentTime": "2026-12-01T00:15:53+00:00"
+  "photovoltaicPowerGenerationToday_kWh": 13.817,
+  "buyElectricityToday_kWh": 0.193,
+  "sellingElectricityToday_kWh": 0.888,
+  "totalConsumptionToday_kWh": 7.016,
+  "batterySoc_percent": 93,
+  "dailyBattCharge_kWh": 8.663,
+  "dailyBattDischarge_kWh": 2.943,
+  "mqttCurrentTime": "2026-12-01T00:31:03+00:00"
 }
