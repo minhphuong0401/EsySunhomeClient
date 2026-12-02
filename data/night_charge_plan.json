@@ -1,5 +1,5 @@
 {
-  "generatedAt": "2026-12-02T15:16:01Z",
+  "generatedAt": "2026-12-02T15:31:11Z",
   "dryRun": true,
   "decision": "no_charge",
   "targetSoc": null,
@@ -16,9 +16,9 @@
       "minSocTarget": 25,
       "pvAfterWindow_kWh": 53.41,
       "loadAfterWindow_kWh": 22.16,
-      "projectedSocAtWindowEnd": 66.8,
+      "projectedSocAtWindowEnd": 67.0,
       "requiredSocAtWindowEnd": 28,
-      "minSocWithoutCharge": 64.4,
+      "minSocWithoutCharge": 64.6,
       "peakSocWithoutCharge": 100.0,
       "pvSlotsAfterWindow_kWh": [
         0.276,
@@ -97,7 +97,7 @@
         0.13
       ],
       "gridImportAfterWindow_kWh": 0.0,
-      "gridExportAfterWindow_kWh": 27.68,
+      "gridExportAfterWindow_kWh": 27.73,
       "gridImportSlotsAfterWindow_kWh": [
         0.0,
         0.0,
@@ -143,11 +143,11 @@
         0.0,
         0.0,
         0.0,
-        0.135,
+        0.162,
         1.093,
         1.66,
         1.395,
-        1.513,
+        1.539,
         2.278,
         1.812,
         2.24,
@@ -179,12 +179,12 @@
       "minSocTarget": 20,
       "pvAfterWindow_kWh": 40.06,
       "loadAfterWindow_kWh": 37.38,
-      "projectedSocAtWindowEnd": 64.4,
+      "projectedSocAtWindowEnd": 64.8,
       "requiredSocAtWindowEnd": 29,
       "minSocWithoutCharge": 50.9,
       "peakSocWithoutCharge": 100.0,
       "gridImportAfterWindow_kWh": 0.0,
-      "gridExportAfterWindow_kWh": 4.74,
+      "gridExportAfterWindow_kWh": 4.85,
       "gridImportSlotsAfterWindow_kWh": [
         0.0,
         0.0,
@@ -240,7 +240,7 @@
         0.0,
         0.24,
         0.713,
-        0.833,
+        0.938,
         1.462,
         0.785,
         0.711,
@@ -270,6 +270,8 @@
     "expected": 23.47,
     "worstCase": 39.59
   },
-  "warnings": [],
+  "warnings": [
+    "PV forecast refresh failed (<urlopen error _ssl.c:1067: The handshake operation timed out>); using forecast fetched at 2026-12-02T14:16:03Z."
+  ],
   "trigger": "scheduled"
 }
