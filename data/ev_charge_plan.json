@@ -1,19 +1,19 @@
 {
-  "generatedAt": "2026-12-03T01:37:42.010546Z",
+  "generatedAt": "2026-12-03T10:37:40.452049Z",
   "dryRun": true,
-  "vehicleSoc": 87.0,
-  "vehicleFetchedAt": "2026-12-03T01:37:41.897419Z",
-  "consumption50km_kWhPer100km": 14.2,
+  "vehicleSoc": 94.0,
+  "vehicleFetchedAt": "2026-12-03T10:37:40.330167Z",
+  "consumption50km_kWhPer100km": 14.8,
   "minimumSoc": 20,
   "tomorrow": {
-    "date": "2026-12-03",
-    "estimatedDistanceKm": 49.6,
-    "socAfterOvernightCharge": 87.0,
-    "socAfterDriving": 71.3
+    "date": "2026-12-04",
+    "estimatedDistanceKm": 39.0,
+    "socAfterOvernightCharge": 94.0,
+    "socAfterDriving": 81.2
   },
   "overnight": {
     "decision": "no_charge",
-    "windowClosed": true,
+    "windowClosed": false,
     "start": null,
     "end": null,
     "currentA": null,
@@ -23,57 +23,18 @@
   },
   "daytime": {
     "window": {
-      "start": "2026-12-03T00:00:00Z",
-      "end": "2026-12-03T06:00:00Z"
+      "start": "2026-12-04T00:00:00Z",
+      "end": "2026-12-04T06:00:00Z"
     },
-    "decision": "charge",
+    "decision": "no_charge",
     "source": "forecast solar surplus after house and home battery",
-    "slots": [
-      {
-        "start": "2026-12-03T02:00:00Z",
-        "end": "2026-12-03T02:30:00Z",
-        "currentA": 10,
-        "energyFromSolar_kWh": 1.15
-      },
-      {
-        "start": "2026-12-03T02:30:00Z",
-        "end": "2026-12-03T03:00:00Z",
-        "currentA": 14,
-        "energyFromSolar_kWh": 1.61
-      },
-      {
-        "start": "2026-12-03T03:00:00Z",
-        "end": "2026-12-03T03:30:00Z",
-        "currentA": 13,
-        "energyFromSolar_kWh": 1.495
-      },
-      {
-        "start": "2026-12-03T03:30:00Z",
-        "end": "2026-12-03T04:00:00Z",
-        "currentA": 12,
-        "energyFromSolar_kWh": 1.38
-      },
-      {
-        "start": "2026-12-03T04:00:00Z",
-        "end": "2026-12-03T04:30:00Z",
-        "currentA": 6,
-        "energyFromSolar_kWh": 0.69
-      },
-      {
-        "start": "2026-12-03T04:30:00Z",
-        "end": "2026-12-03T04:37:00Z",
-        "currentA": 6,
-        "energyFromSolar_kWh": 0.161
-      }
-    ],
-    "energyFromSolar_kWh": 6.49,
-    "opportunityCost_AUD": 0.26,
-    "socAfterCharge": 100.0,
-    "estimatedNextDayKm": 39.0,
-    "requiredSocForNextThreeDays": 51.2,
+    "slots": [],
+    "energyFromSolar_kWh": 0,
+    "opportunityCost_AUD": 0.0,
+    "socAfterCharge": 81.2,
+    "estimatedNextDayKm": 30,
+    "requiredSocForNextThreeDays": 49.6,
     "remainingEnergyBeforeNextNight_kWh": 0
   },
-  "warnings": [
-    "PV forecast refresh failed (<urlopen error _ssl.c:1067: The handshake operation timed out>); using forecast fetched at 2026-12-02T18:16:02Z."
-  ]
+  "warnings": []
 }
