@@ -1,5 +1,5 @@
 {
-  "generatedAt": "2026-12-03T13:01:28Z",
+  "generatedAt": "2026-12-03T13:16:09Z",
   "dryRun": true,
   "decision": "no_charge",
   "targetSoc": null,
@@ -16,9 +16,9 @@
       "minSocTarget": 25,
       "pvAfterWindow_kWh": 51.88,
       "loadAfterWindow_kWh": 22.21,
-      "projectedSocAtWindowEnd": 38.8,
+      "projectedSocAtWindowEnd": 39.1,
       "requiredSocAtWindowEnd": 28,
-      "minSocWithoutCharge": 36.6,
+      "minSocWithoutCharge": 36.9,
       "peakSocWithoutCharge": 100.0,
       "pvSlotsAfterWindow_kWh": [
         0.269,
@@ -62,7 +62,7 @@
         0.529,
         0.527,
         0.722,
-        0.569,
+        0.57,
         0.309,
         0.452,
         0.54,
@@ -72,14 +72,14 @@
         0.81,
         0.856,
         1.366,
-        1.062,
+        1.063,
         0.662,
         0.376,
         0.392,
         0.415,
         0.607,
         0.669,
-        0.908,
+        0.909,
         1.1,
         0.819,
         1.297,
@@ -97,7 +97,7 @@
         0.139
       ],
       "gridImportAfterWindow_kWh": 0.0,
-      "gridExportAfterWindow_kWh": 18.87,
+      "gridExportAfterWindow_kWh": 18.94,
       "gridImportSlotsAfterWindow_kWh": [
         0.0,
         0.0,
@@ -147,11 +147,11 @@
         0.0,
         0.0,
         0.0,
-        1.447,
+        1.495,
         1.493,
-        1.086,
-        1.389,
-        2.036,
+        1.085,
+        1.413,
+        2.042,
         2.328,
         2.152,
         2.129,
@@ -179,10 +179,10 @@
       "minSocTarget": 20,
       "pvAfterWindow_kWh": 38.91,
       "loadAfterWindow_kWh": 38.06,
-      "projectedSocAtWindowEnd": 35.0,
+      "projectedSocAtWindowEnd": 35.4,
       "requiredSocAtWindowEnd": 29,
-      "minSocWithoutCharge": 26.4,
-      "peakSocWithoutCharge": 85.0,
+      "minSocWithoutCharge": 26.8,
+      "peakSocWithoutCharge": 85.4,
       "gridImportAfterWindow_kWh": 0.0,
       "gridExportAfterWindow_kWh": 0.0,
       "gridImportSlotsAfterWindow_kWh": [
@@ -270,6 +270,8 @@
     "expected": 23.47,
     "worstCase": 40.22
   },
-  "warnings": [],
+  "warnings": [
+    "PV forecast refresh failed (<urlopen error _ssl.c:1067: The handshake operation timed out>); using forecast fetched at 2026-12-03T12:15:56Z."
+  ],
   "trigger": "scheduled"
 }
