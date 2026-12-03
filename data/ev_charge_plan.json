@@ -1,19 +1,19 @@
 {
-  "generatedAt": "2026-12-03T10:37:40.452049Z",
+  "generatedAt": "2026-12-03T19:37:43.616702Z",
   "dryRun": true,
   "vehicleSoc": 94.0,
-  "vehicleFetchedAt": "2026-12-03T10:37:40.330167Z",
+  "vehicleFetchedAt": "2026-12-03T19:37:43.476320Z",
   "consumption50km_kWhPer100km": 14.8,
   "minimumSoc": 20,
   "tomorrow": {
     "date": "2026-12-04",
-    "estimatedDistanceKm": 39.0,
+    "estimatedDistanceKm": 38.4,
     "socAfterOvernightCharge": 94.0,
-    "socAfterDriving": 81.2
+    "socAfterDriving": 81.4
   },
   "overnight": {
     "decision": "no_charge",
-    "windowClosed": false,
+    "windowClosed": true,
     "start": null,
     "end": null,
     "currentA": null,
@@ -31,10 +31,12 @@
     "slots": [],
     "energyFromSolar_kWh": 0,
     "opportunityCost_AUD": 0.0,
-    "socAfterCharge": 81.2,
+    "socAfterCharge": 94.0,
     "estimatedNextDayKm": 30,
     "requiredSocForNextThreeDays": 49.6,
     "remainingEnergyBeforeNextNight_kWh": 0
   },
-  "warnings": []
+  "warnings": [
+    "PV forecast refresh failed (<urlopen error _ssl.c:1067: The handshake operation timed out>); using forecast fetched at 2026-12-03T17:46:01Z."
+  ]
 }
