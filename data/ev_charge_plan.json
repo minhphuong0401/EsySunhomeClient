@@ -1,15 +1,15 @@
 {
-  "generatedAt": "2026-12-02T23:37:44.983448Z",
+  "generatedAt": "2026-12-03T01:37:42.010546Z",
   "dryRun": true,
-  "vehicleSoc": 92.0,
-  "vehicleFetchedAt": "2026-12-02T23:37:44.850896Z",
-  "consumption50km_kWhPer100km": 13.9,
+  "vehicleSoc": 87.0,
+  "vehicleFetchedAt": "2026-12-03T01:37:41.897419Z",
+  "consumption50km_kWhPer100km": 14.2,
   "minimumSoc": 20,
   "tomorrow": {
     "date": "2026-12-03",
     "estimatedDistanceKm": 49.6,
-    "socAfterOvernightCharge": 92.0,
-    "socAfterDriving": 76.7
+    "socAfterOvernightCharge": 87.0,
+    "socAfterDriving": 71.3
   },
   "overnight": {
     "decision": "no_charge",
@@ -38,22 +38,42 @@
       {
         "start": "2026-12-03T02:30:00Z",
         "end": "2026-12-03T03:00:00Z",
-        "currentA": 15,
-        "energyFromSolar_kWh": 1.725
+        "currentA": 14,
+        "energyFromSolar_kWh": 1.61
       },
       {
         "start": "2026-12-03T03:00:00Z",
-        "end": "2026-12-03T03:22:00Z",
+        "end": "2026-12-03T03:30:00Z",
         "currentA": 13,
-        "energyFromSolar_kWh": 1.096
+        "energyFromSolar_kWh": 1.495
+      },
+      {
+        "start": "2026-12-03T03:30:00Z",
+        "end": "2026-12-03T04:00:00Z",
+        "currentA": 12,
+        "energyFromSolar_kWh": 1.38
+      },
+      {
+        "start": "2026-12-03T04:00:00Z",
+        "end": "2026-12-03T04:30:00Z",
+        "currentA": 6,
+        "energyFromSolar_kWh": 0.69
+      },
+      {
+        "start": "2026-12-03T04:30:00Z",
+        "end": "2026-12-03T04:37:00Z",
+        "currentA": 6,
+        "energyFromSolar_kWh": 0.161
       }
     ],
-    "energyFromSolar_kWh": 3.97,
-    "opportunityCost_AUD": 0.16,
-    "socAfterCharge": 99.9,
+    "energyFromSolar_kWh": 6.49,
+    "opportunityCost_AUD": 0.26,
+    "socAfterCharge": 100.0,
     "estimatedNextDayKm": 39.0,
-    "requiredSocForNextThreeDays": 50.6,
+    "requiredSocForNextThreeDays": 51.2,
     "remainingEnergyBeforeNextNight_kWh": 0
   },
-  "warnings": []
+  "warnings": [
+    "PV forecast refresh failed (<urlopen error _ssl.c:1067: The handshake operation timed out>); using forecast fetched at 2026-12-02T18:16:02Z."
+  ]
 }
