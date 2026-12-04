@@ -1,5 +1,5 @@
 {
-  "fetchedAt": "2026-12-04T12:01:21Z",
+  "fetchedAt": "2026-12-04T13:15:55Z",
   "source": "open-meteo",
   "forecasts": [
     {
@@ -52,35 +52,35 @@
     },
     {
       "period_end": "2026-12-04T05:30:00Z",
-      "pv_estimate": 3.2974
+      "pv_estimate": 3.2697
     },
     {
       "period_end": "2026-12-04T06:00:00Z",
-      "pv_estimate": 3.2974
+      "pv_estimate": 3.2697
     },
     {
       "period_end": "2026-12-04T06:30:00Z",
-      "pv_estimate": 1.8389
+      "pv_estimate": 1.986
     },
     {
       "period_end": "2026-12-04T07:00:00Z",
-      "pv_estimate": 1.8389
+      "pv_estimate": 1.986
     },
     {
       "period_end": "2026-12-04T07:30:00Z",
-      "pv_estimate": 0.6092
+      "pv_estimate": 0.6466
     },
     {
       "period_end": "2026-12-04T08:00:00Z",
-      "pv_estimate": 0.6092
+      "pv_estimate": 0.6466
     },
     {
       "period_end": "2026-12-04T08:30:00Z",
-      "pv_estimate": 0.1048
+      "pv_estimate": 0.1158
     },
     {
       "period_end": "2026-12-04T09:00:00Z",
-      "pv_estimate": 0.1048
+      "pv_estimate": 0.1158
     },
     {
       "period_end": "2026-12-04T09:30:00Z",
@@ -164,115 +164,115 @@
     },
     {
       "period_end": "2026-12-04T19:30:00Z",
-      "pv_estimate": 0.5443
+      "pv_estimate": 0.551
     },
     {
       "period_end": "2026-12-04T20:00:00Z",
-      "pv_estimate": 0.5443
+      "pv_estimate": 0.551
     },
     {
       "period_end": "2026-12-04T20:30:00Z",
-      "pv_estimate": 2.0799
+      "pv_estimate": 2.092
     },
     {
       "period_end": "2026-12-04T21:00:00Z",
-      "pv_estimate": 2.0799
+      "pv_estimate": 2.092
     },
     {
       "period_end": "2026-12-04T21:30:00Z",
-      "pv_estimate": 3.6842
+      "pv_estimate": 3.6432
     },
     {
       "period_end": "2026-12-04T22:00:00Z",
-      "pv_estimate": 3.6842
+      "pv_estimate": 3.6432
     },
     {
       "period_end": "2026-12-04T22:30:00Z",
-      "pv_estimate": 4.9589
+      "pv_estimate": 5.0209
     },
     {
       "period_end": "2026-12-04T23:00:00Z",
-      "pv_estimate": 4.9589
+      "pv_estimate": 5.0209
     },
     {
       "period_end": "2026-12-04T23:30:00Z",
-      "pv_estimate": 6.2801
+      "pv_estimate": 6.3219
     },
     {
       "period_end": "2026-12-05T00:00:00Z",
-      "pv_estimate": 6.2801
+      "pv_estimate": 6.3219
     },
     {
       "period_end": "2026-12-05T00:30:00Z",
-      "pv_estimate": 7.0981
+      "pv_estimate": 7.0838
     },
     {
       "period_end": "2026-12-05T01:00:00Z",
-      "pv_estimate": 7.0981
+      "pv_estimate": 7.0838
     },
     {
       "period_end": "2026-12-05T01:30:00Z",
-      "pv_estimate": 7.302
+      "pv_estimate": 7.3635
     },
     {
       "period_end": "2026-12-05T02:00:00Z",
-      "pv_estimate": 7.302
+      "pv_estimate": 7.3635
     },
     {
       "period_end": "2026-12-05T02:30:00Z",
-      "pv_estimate": 7.0115
+      "pv_estimate": 7.0621
     },
     {
       "period_end": "2026-12-05T03:00:00Z",
-      "pv_estimate": 7.0115
+      "pv_estimate": 7.0621
     },
     {
       "period_end": "2026-12-05T03:30:00Z",
-      "pv_estimate": 6.402
+      "pv_estimate": 6.4561
     },
     {
       "period_end": "2026-12-05T04:00:00Z",
-      "pv_estimate": 6.402
+      "pv_estimate": 6.4561
     },
     {
       "period_end": "2026-12-05T04:30:00Z",
-      "pv_estimate": 5.3022
+      "pv_estimate": 5.2908
     },
     {
       "period_end": "2026-12-05T05:00:00Z",
-      "pv_estimate": 5.3022
+      "pv_estimate": 5.2908
     },
     {
       "period_end": "2026-12-05T05:30:00Z",
-      "pv_estimate": 3.7954
+      "pv_estimate": 3.7952
     },
     {
       "period_end": "2026-12-05T06:00:00Z",
-      "pv_estimate": 3.7954
+      "pv_estimate": 3.7952
     },
     {
       "period_end": "2026-12-05T06:30:00Z",
-      "pv_estimate": 2.3004
+      "pv_estimate": 2.282
     },
     {
       "period_end": "2026-12-05T07:00:00Z",
-      "pv_estimate": 2.3004
+      "pv_estimate": 2.282
     },
     {
       "period_end": "2026-12-05T07:30:00Z",
-      "pv_estimate": 0.7426
+      "pv_estimate": 0.7395
     },
     {
       "period_end": "2026-12-05T08:00:00Z",
-      "pv_estimate": 0.7426
+      "pv_estimate": 0.7395
     },
     {
       "period_end": "2026-12-05T08:30:00Z",
-      "pv_estimate": 0.1352
+      "pv_estimate": 0.1361
     },
     {
       "period_end": "2026-12-05T09:00:00Z",
-      "pv_estimate": 0.1352
+      "pv_estimate": 0.1361
     },
     {
       "period_end": "2026-12-05T09:30:00Z",
@@ -348,123 +348,123 @@
     },
     {
       "period_end": "2026-12-05T18:30:00Z",
-      "pv_estimate": 0.0313
+      "pv_estimate": 0.0155
     },
     {
       "period_end": "2026-12-05T19:00:00Z",
-      "pv_estimate": 0.0313
+      "pv_estimate": 0.0155
     },
     {
       "period_end": "2026-12-05T19:30:00Z",
-      "pv_estimate": 0.4829
+      "pv_estimate": 0.5154
     },
     {
       "period_end": "2026-12-05T20:00:00Z",
-      "pv_estimate": 0.4829
+      "pv_estimate": 0.5154
     },
     {
       "period_end": "2026-12-05T20:30:00Z",
-      "pv_estimate": 1.6262
+      "pv_estimate": 1.5691
     },
     {
       "period_end": "2026-12-05T21:00:00Z",
-      "pv_estimate": 1.6262
+      "pv_estimate": 1.5691
     },
     {
       "period_end": "2026-12-05T21:30:00Z",
-      "pv_estimate": 2.6755
+      "pv_estimate": 2.9393
     },
     {
       "period_end": "2026-12-05T22:00:00Z",
-      "pv_estimate": 2.6755
+      "pv_estimate": 2.9393
     },
     {
       "period_end": "2026-12-05T22:30:00Z",
-      "pv_estimate": 3.785
+      "pv_estimate": 3.9831
     },
     {
       "period_end": "2026-12-05T23:00:00Z",
-      "pv_estimate": 3.785
+      "pv_estimate": 3.9831
     },
     {
       "period_end": "2026-12-05T23:30:00Z",
-      "pv_estimate": 5.3424
+      "pv_estimate": 5.328
     },
     {
       "period_end": "2026-12-06T00:00:00Z",
-      "pv_estimate": 5.3424
+      "pv_estimate": 5.328
     },
     {
       "period_end": "2026-12-06T00:30:00Z",
-      "pv_estimate": 6.8618
+      "pv_estimate": 6.9546
     },
     {
       "period_end": "2026-12-06T01:00:00Z",
-      "pv_estimate": 6.8618
+      "pv_estimate": 6.9546
     },
     {
       "period_end": "2026-12-06T01:30:00Z",
-      "pv_estimate": 7.3691
+      "pv_estimate": 7.4425
     },
     {
       "period_end": "2026-12-06T02:00:00Z",
-      "pv_estimate": 7.3691
+      "pv_estimate": 7.4425
     },
     {
       "period_end": "2026-12-06T02:30:00Z",
-      "pv_estimate": 7.2275
+      "pv_estimate": 7.2911
     },
     {
       "period_end": "2026-12-06T03:00:00Z",
-      "pv_estimate": 7.2275
+      "pv_estimate": 7.2911
     },
     {
       "period_end": "2026-12-06T03:30:00Z",
-      "pv_estimate": 6.6371
+      "pv_estimate": 6.6245
     },
     {
       "period_end": "2026-12-06T04:00:00Z",
-      "pv_estimate": 6.6371
+      "pv_estimate": 6.6245
     },
     {
       "period_end": "2026-12-06T04:30:00Z",
-      "pv_estimate": 5.4971
+      "pv_estimate": 5.4864
     },
     {
       "period_end": "2026-12-06T05:00:00Z",
-      "pv_estimate": 5.4971
+      "pv_estimate": 5.4864
     },
     {
       "period_end": "2026-12-06T05:30:00Z",
-      "pv_estimate": 4.0112
+      "pv_estimate": 4.0121
     },
     {
       "period_end": "2026-12-06T06:00:00Z",
-      "pv_estimate": 4.0112
+      "pv_estimate": 4.0121
     },
     {
       "period_end": "2026-12-06T06:30:00Z",
-      "pv_estimate": 2.3527
+      "pv_estimate": 2.3592
     },
     {
       "period_end": "2026-12-06T07:00:00Z",
-      "pv_estimate": 2.3527
+      "pv_estimate": 2.3592
     },
     {
       "period_end": "2026-12-06T07:30:00Z",
-      "pv_estimate": 0.7429
+      "pv_estimate": 0.7491
     },
     {
       "period_end": "2026-12-06T08:00:00Z",
-      "pv_estimate": 0.7429
+      "pv_estimate": 0.7491
     },
     {
       "period_end": "2026-12-06T08:30:00Z",
-      "pv_estimate": 0.1309
+      "pv_estimate": 0.1247
     },
     {
       "period_end": "2026-12-06T09:00:00Z",
-      "pv_estimate": 0.1309
+      "pv_estimate": 0.1247
     },
     {
       "period_end": "2026-12-06T09:30:00Z",
@@ -540,43 +540,43 @@
     },
     {
       "period_end": "2026-12-06T18:30:00Z",
-      "pv_estimate": 0.0231
+      "pv_estimate": 0.0308
     },
     {
       "period_end": "2026-12-06T19:00:00Z",
-      "pv_estimate": 0.0231
+      "pv_estimate": 0.0308
     },
     {
       "period_end": "2026-12-06T19:30:00Z",
-      "pv_estimate": 0.5423
+      "pv_estimate": 0.5465
     },
     {
       "period_end": "2026-12-06T20:00:00Z",
-      "pv_estimate": 0.5423
+      "pv_estimate": 0.5465
     },
     {
       "period_end": "2026-12-06T20:30:00Z",
-      "pv_estimate": 2.1126
+      "pv_estimate": 2.1095
     },
     {
       "period_end": "2026-12-06T21:00:00Z",
-      "pv_estimate": 2.1126
+      "pv_estimate": 2.1095
     },
     {
       "period_end": "2026-12-06T21:30:00Z",
-      "pv_estimate": 3.9193
+      "pv_estimate": 3.7169
     },
     {
       "period_end": "2026-12-06T22:00:00Z",
-      "pv_estimate": 3.9193
+      "pv_estimate": 3.7169
     },
     {
       "period_end": "2026-12-06T22:30:00Z",
-      "pv_estimate": 4.9335
+      "pv_estimate": 4.6618
     },
     {
       "period_end": "2026-12-06T23:00:00Z",
-      "pv_estimate": 4.9335
+      "pv_estimate": 4.6618
     }
   ]
 }
