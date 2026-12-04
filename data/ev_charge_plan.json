@@ -1,8 +1,8 @@
 {
-  "generatedAt": "2026-12-03T23:37:43.272740Z",
+  "generatedAt": "2026-12-04T01:37:44.109598Z",
   "dryRun": true,
   "vehicleSoc": 87.0,
-  "vehicleFetchedAt": "2026-12-03T23:37:43.157439Z",
+  "vehicleFetchedAt": "2026-12-04T01:37:43.973033Z",
   "consumption50km_kWhPer100km": 15.8,
   "minimumSoc": 20,
   "tomorrow": {
@@ -36,7 +36,5 @@
     "requiredSocForNextThreeDays": 51.6,
     "remainingEnergyBeforeNextNight_kWh": 0
   },
-  "warnings": [
-    "PV forecast refresh failed (<urlopen error _ssl.c:1067: The handshake operation timed out>); using forecast fetched at 2026-12-03T17:46:01Z."
-  ]
+  "warnings": []
 }
