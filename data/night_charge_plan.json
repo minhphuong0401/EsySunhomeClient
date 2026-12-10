@@ -1,5 +1,5 @@
 {
-  "generatedAt": "2026-12-10T12:01:25Z",
+  "generatedAt": "2026-12-10T12:15:59Z",
   "dryRun": true,
   "decision": "no_charge",
   "targetSoc": null,
@@ -16,7 +16,7 @@
       "minSocTarget": 25,
       "pvAfterWindow_kWh": 59.54,
       "loadAfterWindow_kWh": 20.49,
-      "projectedSocAtWindowEnd": 87.6,
+      "projectedSocAtWindowEnd": 87.9,
       "requiredSocAtWindowEnd": 27,
       "minSocWithoutCharge": 81.9,
       "peakSocWithoutCharge": 100.0,
@@ -87,17 +87,17 @@
         0.925,
         0.661,
         0.473,
-        0.855,
+        0.854,
         0.307,
         0.23,
         0.196,
         0.186,
         0.174,
         0.166,
-        0.141
+        0.142
       ],
       "gridImportAfterWindow_kWh": 0.0,
-      "gridExportAfterWindow_kWh": 40.06,
+      "gridExportAfterWindow_kWh": 40.14,
       "gridImportSlotsAfterWindow_kWh": [
         0.0,
         0.0,
@@ -143,8 +143,8 @@
         0.0,
         0.592,
         0.42,
-        1.283,
-        2.307,
+        1.34,
+        2.328,
         2.8,
         2.305,
         2.81,
@@ -175,18 +175,18 @@
         0.0
       ],
       "gridImportDay_kWh": 0.0,
-      "gridExportDay_kWh": 40.06
+      "gridExportDay_kWh": 40.14
     },
     "worstCase": {
       "minSocTarget": 20,
       "pvAfterWindow_kWh": 44.66,
       "loadAfterWindow_kWh": 37.38,
-      "projectedSocAtWindowEnd": 81.3,
+      "projectedSocAtWindowEnd": 82.0,
       "requiredSocAtWindowEnd": 30,
-      "minSocWithoutCharge": 54.7,
+      "minSocWithoutCharge": 54.6,
       "peakSocWithoutCharge": 100.0,
       "gridImportAfterWindow_kWh": 0.0,
-      "gridExportAfterWindow_kWh": 12.88,
+      "gridExportAfterWindow_kWh": 13.07,
       "gridImportSlotsAfterWindow_kWh": [
         0.0,
         0.0,
@@ -233,11 +233,11 @@
         0.0,
         0.0,
         0.0,
-        0.245,
+        0.303,
         0.729,
         0.0,
         0.282,
-        0.306,
+        0.432,
         0.635,
         1.307,
         1.464,
@@ -264,10 +264,10 @@
         0.0
       ],
       "gridImportDay_kWh": 0.0,
-      "gridExportDay_kWh": 12.88
+      "gridExportDay_kWh": 13.07
     }
   },
-  "forecastFetchedAt": "2026-12-10T11:01:26Z",
+  "forecastFetchedAt": "2026-12-10T12:15:59Z",
   "loadHistoryDays": 29,
   "fullLoadHistoryDays": 28,
   "dailyLoad_kWh": {
