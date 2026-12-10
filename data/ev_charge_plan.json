@@ -1,8 +1,8 @@
 {
-  "generatedAt": "2026-12-09T23:37:45.236704Z",
+  "generatedAt": "2026-12-10T01:37:44.978114Z",
   "dryRun": true,
   "vehicleSoc": 86.0,
-  "vehicleFetchedAt": "2026-12-09T23:37:45.087965Z",
+  "vehicleFetchedAt": "2026-12-10T01:37:44.838778Z",
   "consumption50km_kWhPer100km": 15.8,
   "minimumSoc": 20,
   "tomorrow": {
@@ -30,24 +30,6 @@
     "source": "forecast solar surplus after house and home battery",
     "slots": [
       {
-        "start": "2026-12-10T00:00:00Z",
-        "end": "2026-12-10T00:30:00Z",
-        "currentA": 9,
-        "energyFromSolar_kWh": 1.035
-      },
-      {
-        "start": "2026-12-10T00:30:00Z",
-        "end": "2026-12-10T01:00:00Z",
-        "currentA": 8,
-        "energyFromSolar_kWh": 0.92
-      },
-      {
-        "start": "2026-12-10T01:30:00Z",
-        "end": "2026-12-10T02:00:00Z",
-        "currentA": 10,
-        "energyFromSolar_kWh": 1.15
-      },
-      {
         "start": "2026-12-10T02:00:00Z",
         "end": "2026-12-10T02:30:00Z",
         "currentA": 13,
@@ -61,15 +43,15 @@
       },
       {
         "start": "2026-12-10T03:00:00Z",
-        "end": "2026-12-10T03:01:00Z",
+        "end": "2026-12-10T03:30:00Z",
         "currentA": 17,
-        "energyFromSolar_kWh": 0.065
+        "energyFromSolar_kWh": 1.955
       },
       {
-        "start": "2026-12-10T04:00:00Z",
-        "end": "2026-12-10T04:01:00Z",
-        "currentA": 7,
-        "energyFromSolar_kWh": 0.027
+        "start": "2026-12-10T03:30:00Z",
+        "end": "2026-12-10T03:48:00Z",
+        "currentA": 18,
+        "energyFromSolar_kWh": 1.242
       }
     ],
     "energyFromSolar_kWh": 6.99,
