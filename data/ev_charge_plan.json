@@ -1,19 +1,19 @@
 {
-  "generatedAt": "2026-12-13T10:37:42.628824Z",
+  "generatedAt": "2026-12-13T19:37:37.781198Z",
   "dryRun": true,
-  "vehicleSoc": 86.0,
-  "vehicleFetchedAt": "2026-12-13T10:37:42.485465Z",
+  "vehicleSoc": 85.0,
+  "vehicleFetchedAt": "2026-12-13T19:37:37.659318Z",
   "consumption50km_kWhPer100km": 15.8,
   "minimumSoc": 20,
   "tomorrow": {
     "date": "2026-12-14",
     "estimatedDistanceKm": 30,
-    "socAfterOvernightCharge": 86.0,
-    "socAfterDriving": 75.5
+    "socAfterOvernightCharge": 85.0,
+    "socAfterDriving": 74.5
   },
   "overnight": {
     "decision": "no_charge",
-    "windowClosed": false,
+    "windowClosed": true,
     "start": null,
     "end": null,
     "currentA": null,
@@ -26,34 +26,17 @@
       "start": "2026-12-14T00:00:00Z",
       "end": "2026-12-14T06:00:00Z"
     },
-    "decision": "charge",
+    "decision": "no_charge",
     "source": "forecast solar surplus after house and home battery",
-    "slots": [
-      {
-        "start": "2026-12-14T01:30:00Z",
-        "end": "2026-12-14T02:00:00Z",
-        "currentA": 8,
-        "energyFromSolar_kWh": 0.92
-      },
-      {
-        "start": "2026-12-14T02:30:00Z",
-        "end": "2026-12-14T03:00:00Z",
-        "currentA": 6,
-        "energyFromSolar_kWh": 0.69
-      },
-      {
-        "start": "2026-12-14T04:00:00Z",
-        "end": "2026-12-14T04:30:00Z",
-        "currentA": 8,
-        "energyFromSolar_kWh": 0.92
-      }
-    ],
-    "energyFromSolar_kWh": 2.53,
-    "opportunityCost_AUD": 0.1,
-    "socAfterCharge": 80.5,
+    "slots": [],
+    "energyFromSolar_kWh": 0,
+    "opportunityCost_AUD": 0.0,
+    "socAfterCharge": 85.0,
     "estimatedNextDayKm": 30,
     "requiredSocForNextThreeDays": 60.7,
     "remainingEnergyBeforeNextNight_kWh": 0
   },
-  "warnings": []
+  "warnings": [
+    "Daytime surplus unavailable (Home energy snapshot is too old); overnight advice only."
+  ]
 }
