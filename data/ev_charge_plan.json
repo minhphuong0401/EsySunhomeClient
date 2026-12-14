@@ -1,8 +1,8 @@
 {
-  "generatedAt": "2026-12-14T10:37:40.438810Z",
+  "generatedAt": "2026-12-14T19:37:45.693638Z",
   "dryRun": true,
   "vehicleSoc": 85.0,
-  "vehicleFetchedAt": "2026-12-14T10:37:40.297149Z",
+  "vehicleFetchedAt": "2026-12-14T19:37:45.568602Z",
   "consumption50km_kWhPer100km": 15.8,
   "minimumSoc": 20,
   "tomorrow": {
@@ -13,7 +13,7 @@
   },
   "overnight": {
     "decision": "no_charge",
-    "windowClosed": false,
+    "windowClosed": true,
     "start": null,
     "end": null,
     "currentA": null,
@@ -30,10 +30,16 @@
     "source": "forecast solar surplus after house and home battery",
     "slots": [
       {
+        "start": "2026-12-15T00:00:00Z",
+        "end": "2026-12-15T00:30:00Z",
+        "currentA": 10,
+        "energyFromSolar_kWh": 1.15
+      },
+      {
         "start": "2026-12-15T01:30:00Z",
         "end": "2026-12-15T02:00:00Z",
-        "currentA": 8,
-        "energyFromSolar_kWh": 0.92
+        "currentA": 13,
+        "energyFromSolar_kWh": 1.495
       },
       {
         "start": "2026-12-15T02:00:00Z",
@@ -44,25 +50,31 @@
       {
         "start": "2026-12-15T02:30:00Z",
         "end": "2026-12-15T03:00:00Z",
-        "currentA": 12,
-        "energyFromSolar_kWh": 1.38
+        "currentA": 11,
+        "energyFromSolar_kWh": 1.265
       },
       {
         "start": "2026-12-15T03:00:00Z",
         "end": "2026-12-15T03:30:00Z",
-        "currentA": 9,
-        "energyFromSolar_kWh": 1.035
+        "currentA": 8,
+        "energyFromSolar_kWh": 0.92
       },
       {
         "start": "2026-12-15T03:30:00Z",
         "end": "2026-12-15T04:00:00Z",
-        "currentA": 9,
-        "energyFromSolar_kWh": 1.035
+        "currentA": 8,
+        "energyFromSolar_kWh": 0.92
+      },
+      {
+        "start": "2026-12-15T04:00:00Z",
+        "end": "2026-12-15T04:30:00Z",
+        "currentA": 7,
+        "energyFromSolar_kWh": 0.805
       }
     ],
-    "energyFromSolar_kWh": 5.29,
-    "opportunityCost_AUD": 0.21,
-    "socAfterCharge": 85.0,
+    "energyFromSolar_kWh": 7.47,
+    "opportunityCost_AUD": 0.3,
+    "socAfterCharge": 100.0,
     "estimatedNextDayKm": 38.0,
     "requiredSocForNextThreeDays": 62.8,
     "remainingEnergyBeforeNextNight_kWh": 0
