@@ -1,19 +1,19 @@
 {
-  "generatedAt": "2026-12-18T01:37:50.521125Z",
+  "generatedAt": "2026-12-18T10:37:47.500617Z",
   "dryRun": true,
   "vehicleSoc": 84.0,
-  "vehicleFetchedAt": "2026-12-18T01:37:50.403236Z",
+  "vehicleFetchedAt": "2026-12-18T10:37:47.301015Z",
   "consumption50km_kWhPer100km": 15.8,
   "minimumSoc": 20,
   "tomorrow": {
-    "date": "2026-12-18",
-    "estimatedDistanceKm": 33.2,
+    "date": "2026-12-19",
+    "estimatedDistanceKm": 30,
     "socAfterOvernightCharge": 84.0,
-    "socAfterDriving": 72.3
+    "socAfterDriving": 73.5
   },
   "overnight": {
     "decision": "no_charge",
-    "windowClosed": true,
+    "windowClosed": false,
     "start": null,
     "end": null,
     "currentA": null,
@@ -23,40 +23,15 @@
   },
   "daytime": {
     "window": {
-      "start": "2026-12-18T00:00:00Z",
-      "end": "2026-12-18T06:00:00Z"
+      "start": "2026-12-19T00:00:00Z",
+      "end": "2026-12-19T06:00:00Z"
     },
-    "decision": "charge",
+    "decision": "no_charge",
     "source": "forecast solar surplus after house and home battery",
-    "slots": [
-      {
-        "start": "2026-12-18T02:00:00Z",
-        "end": "2026-12-18T02:30:00Z",
-        "currentA": 13,
-        "energyFromSolar_kWh": 1.495
-      },
-      {
-        "start": "2026-12-18T02:30:00Z",
-        "end": "2026-12-18T03:00:00Z",
-        "currentA": 14,
-        "energyFromSolar_kWh": 1.61
-      },
-      {
-        "start": "2026-12-18T03:00:00Z",
-        "end": "2026-12-18T03:30:00Z",
-        "currentA": 12,
-        "energyFromSolar_kWh": 1.38
-      },
-      {
-        "start": "2026-12-18T03:30:00Z",
-        "end": "2026-12-18T04:00:00Z",
-        "currentA": 12,
-        "energyFromSolar_kWh": 1.38
-      }
-    ],
-    "energyFromSolar_kWh": 5.87,
-    "opportunityCost_AUD": 0.23,
-    "socAfterCharge": 95.7,
+    "slots": [],
+    "energyFromSolar_kWh": 0,
+    "opportunityCost_AUD": 0.0,
+    "socAfterCharge": 73.5,
     "estimatedNextDayKm": 30,
     "requiredSocForNextThreeDays": 51.6,
     "remainingEnergyBeforeNextNight_kWh": 0
