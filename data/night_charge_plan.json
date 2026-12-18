@@ -1,11 +1,11 @@
 {
-  "generatedAt": "2026-12-18T16:46:06Z",
+  "generatedAt": "2026-12-18T17:01:26Z",
   "dryRun": true,
   "decision": "no_charge",
   "targetSoc": null,
   "gridCharge_kWh": 0.0,
   "estimatedChargeCost_AUD": 0.0,
-  "batterySoc": 88.0,
+  "batterySoc": 87.0,
   "window": {
     "start": "2026-12-18T13:00:00Z",
     "end": "2026-12-18T19:00:00Z",
@@ -16,9 +16,9 @@
       "minSocTarget": 25,
       "pvAfterWindow_kWh": 26.68,
       "loadAfterWindow_kWh": 16.44,
-      "projectedSocAtWindowEnd": 83.3,
+      "projectedSocAtWindowEnd": 82.8,
       "requiredSocAtWindowEnd": 30,
-      "minSocWithoutCharge": 79.2,
+      "minSocWithoutCharge": 78.7,
       "peakSocWithoutCharge": 100.0,
       "pvSlotsAfterWindow_kWh": [
         0.119,
@@ -83,7 +83,7 @@
         0.284,
         0.254,
         0.252,
-        0.652,
+        0.653,
         1.046,
         0.49,
         0.495,
@@ -97,7 +97,7 @@
         0.266
       ],
       "gridImportAfterWindow_kWh": 0.0,
-      "gridExportAfterWindow_kWh": 10.42,
+      "gridExportAfterWindow_kWh": 10.29,
       "gridImportSlotsAfterWindow_kWh": [
         0.0,
         0.0,
@@ -150,9 +150,9 @@
         0.0,
         0.0,
         0.189,
-        1.145,
+        1.013,
         1.244,
-        1.272,
+        1.271,
         0.982,
         1.04,
         1.052,
@@ -179,10 +179,10 @@
       "minSocTarget": 20,
       "pvAfterWindow_kWh": 20.01,
       "loadAfterWindow_kWh": 28.46,
-      "projectedSocAtWindowEnd": 79.8,
+      "projectedSocAtWindowEnd": 79.7,
       "requiredSocAtWindowEnd": 58,
-      "minSocWithoutCharge": 42.1,
-      "peakSocWithoutCharge": 80.5,
+      "minSocWithoutCharge": 42.0,
+      "peakSocWithoutCharge": 80.4,
       "gridImportAfterWindow_kWh": 0.0,
       "gridExportAfterWindow_kWh": 0.0,
       "gridImportSlotsAfterWindow_kWh": [
@@ -263,7 +263,7 @@
       ]
     }
   },
-  "forecastFetchedAt": "2026-12-18T15:46:09Z",
+  "forecastFetchedAt": "2026-12-18T17:01:26Z",
   "loadHistoryDays": 29,
   "fullLoadHistoryDays": 27,
   "dailyLoad_kWh": {
