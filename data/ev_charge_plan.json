@@ -1,8 +1,8 @@
 {
-  "generatedAt": "2026-12-20T19:37:40.351491Z",
+  "generatedAt": "2026-12-20T23:37:42.986496Z",
   "dryRun": true,
   "vehicleSoc": 83.0,
-  "vehicleFetchedAt": "2026-12-20T19:37:40.233037Z",
+  "vehicleFetchedAt": "2026-12-20T23:37:42.849486Z",
   "consumption50km_kWhPer100km": 15.8,
   "minimumSoc": 20,
   "tomorrow": {
@@ -32,8 +32,8 @@
       {
         "start": "2026-12-21T00:00:00Z",
         "end": "2026-12-21T00:30:00Z",
-        "currentA": 11,
-        "energyFromSolar_kWh": 1.265
+        "currentA": 10,
+        "energyFromSolar_kWh": 1.15
       },
       {
         "start": "2026-12-21T00:30:00Z",
@@ -44,8 +44,8 @@
       {
         "start": "2026-12-21T01:00:00Z",
         "end": "2026-12-21T01:30:00Z",
-        "currentA": 17,
-        "energyFromSolar_kWh": 1.955
+        "currentA": 16,
+        "energyFromSolar_kWh": 1.84
       },
       {
         "start": "2026-12-21T01:30:00Z",
@@ -61,15 +61,9 @@
       },
       {
         "start": "2026-12-21T02:30:00Z",
-        "end": "2026-12-21T02:38:00Z",
+        "end": "2026-12-21T02:42:00Z",
         "currentA": 17,
-        "energyFromSolar_kWh": 0.521
-      },
-      {
-        "start": "2026-12-21T05:00:00Z",
-        "end": "2026-12-21T05:01:00Z",
-        "currentA": 9,
-        "energyFromSolar_kWh": 0.034
+        "energyFromSolar_kWh": 0.782
       }
     ],
     "energyFromSolar_kWh": 8.49,
