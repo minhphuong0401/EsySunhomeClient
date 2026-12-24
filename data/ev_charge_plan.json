@@ -1,19 +1,19 @@
 {
-  "generatedAt": "2026-12-24T10:37:44.863265Z",
+  "generatedAt": "2026-12-24T19:37:46.751554Z",
   "dryRun": true,
   "vehicleSoc": 83.0,
-  "vehicleFetchedAt": "2026-12-24T10:37:44.726105Z",
+  "vehicleFetchedAt": "2026-12-24T19:37:46.605662Z",
   "consumption50km_kWhPer100km": 15.8,
   "minimumSoc": 20,
   "tomorrow": {
     "date": "2026-12-25",
-    "estimatedDistanceKm": 36.0,
+    "estimatedDistanceKm": 33.2,
     "socAfterOvernightCharge": 83.0,
-    "socAfterDriving": 70.4
+    "socAfterDriving": 71.3
   },
   "overnight": {
     "decision": "no_charge",
-    "windowClosed": false,
+    "windowClosed": true,
     "start": null,
     "end": null,
     "currentA": null,
@@ -31,7 +31,7 @@
     "slots": [],
     "energyFromSolar_kWh": 0,
     "opportunityCost_AUD": 0.0,
-    "socAfterCharge": 70.4,
+    "socAfterCharge": 83.0,
     "estimatedNextDayKm": 30,
     "requiredSocForNextThreeDays": 51.6,
     "remainingEnergyBeforeNextNight_kWh": 0
