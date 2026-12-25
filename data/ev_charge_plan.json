@@ -1,8 +1,8 @@
 {
-  "generatedAt": "2026-12-24T23:37:42.818676Z",
+  "generatedAt": "2026-12-25T01:37:45.756805Z",
   "dryRun": true,
   "vehicleSoc": 83.0,
-  "vehicleFetchedAt": "2026-12-24T23:37:42.689709Z",
+  "vehicleFetchedAt": "2026-12-25T01:37:45.567863Z",
   "consumption50km_kWhPer100km": 15.8,
   "minimumSoc": 20,
   "tomorrow": {
@@ -26,28 +26,17 @@
       "start": "2026-12-25T00:00:00Z",
       "end": "2026-12-25T06:00:00Z"
     },
-    "decision": "charge",
+    "decision": "no_charge",
     "source": "forecast solar surplus after house and home battery",
-    "slots": [
-      {
-        "start": "2026-12-25T02:00:00Z",
-        "end": "2026-12-25T02:30:00Z",
-        "currentA": 10,
-        "energyFromSolar_kWh": 1.15
-      },
-      {
-        "start": "2026-12-25T02:30:00Z",
-        "end": "2026-12-25T03:00:00Z",
-        "currentA": 10,
-        "energyFromSolar_kWh": 1.15
-      }
-    ],
-    "energyFromSolar_kWh": 2.3,
-    "opportunityCost_AUD": 0.09,
-    "socAfterCharge": 87.6,
+    "slots": [],
+    "energyFromSolar_kWh": 0,
+    "opportunityCost_AUD": 0.0,
+    "socAfterCharge": 83.0,
     "estimatedNextDayKm": 30,
     "requiredSocForNextThreeDays": 51.6,
     "remainingEnergyBeforeNextNight_kWh": 0
   },
-  "warnings": []
+  "warnings": [
+    "PV forecast refresh failed (HTTP Error 429: Too Many Requests); using forecast fetched at 2026-12-24T18:31:28Z."
+  ]
 }
