@@ -1,5 +1,5 @@
 {
-  "generatedAt": "2026-12-27T12:46:05Z",
+  "generatedAt": "2026-12-27T13:01:22Z",
   "dryRun": true,
   "decision": "no_charge",
   "targetSoc": null,
@@ -16,9 +16,9 @@
       "minSocTarget": 25,
       "pvAfterWindow_kWh": 58.58,
       "loadAfterWindow_kWh": 4.5,
-      "projectedSocAtWindowEnd": 90.4,
+      "projectedSocAtWindowEnd": 90.7,
       "requiredSocAtWindowEnd": 25,
-      "minSocWithoutCharge": 90.4,
+      "minSocWithoutCharge": 90.7,
       "peakSocWithoutCharge": 100.0,
       "pvSlotsAfterWindow_kWh": [
         0.175,
@@ -97,7 +97,7 @@
         0.126
       ],
       "gridImportAfterWindow_kWh": 0.0,
-      "gridExportAfterWindow_kWh": 52.63,
+      "gridExportAfterWindow_kWh": 52.71,
       "gridImportSlotsAfterWindow_kWh": [
         0.0,
         0.0,
@@ -141,7 +141,7 @@
         0.0,
         0.0,
         0.0,
-        0.9,
+        0.978,
         1.659,
         2.306,
         2.3,
@@ -173,20 +173,18 @@
         0.0,
         0.0,
         0.0
-      ],
-      "gridImportDay_kWh": 0.0,
-      "gridExportDay_kWh": 52.63
+      ]
     },
     "worstCase": {
       "minSocTarget": 20,
       "pvAfterWindow_kWh": 43.94,
       "loadAfterWindow_kWh": 15.67,
-      "projectedSocAtWindowEnd": 73.9,
+      "projectedSocAtWindowEnd": 74.8,
       "requiredSocAtWindowEnd": 23,
-      "minSocWithoutCharge": 71.6,
+      "minSocWithoutCharge": 72.5,
       "peakSocWithoutCharge": 100.0,
       "gridImportAfterWindow_kWh": 0.0,
-      "gridExportAfterWindow_kWh": 25.75,
+      "gridExportAfterWindow_kWh": 25.99,
       "gridImportSlotsAfterWindow_kWh": [
         0.0,
         0.0,
@@ -232,11 +230,11 @@
         0.0,
         0.0,
         0.0,
-        0.122,
+        0.193,
         0.406,
         0.791,
         0.791,
-        1.487,
+        1.653,
         2.143,
         2.299,
         2.308,
@@ -262,13 +260,11 @@
         0.0,
         0.0,
         0.0
-      ],
-      "gridImportDay_kWh": 0.0,
-      "gridExportDay_kWh": 25.75
+      ]
     }
   },
   "forecastFetchedAt": "2026-12-27T12:16:01Z",
-  "loadHistoryDays": 28,
+  "loadHistoryDays": 29,
   "fullLoadHistoryDays": 27,
   "dailyLoad_kWh": {
     "expected": 6.01,
