@@ -1,5 +1,5 @@
 {
-  "generatedAt": "2026-12-28T11:46:03Z",
+  "generatedAt": "2026-12-28T12:01:27Z",
   "dryRun": true,
   "decision": "no_charge",
   "targetSoc": null,
@@ -16,9 +16,9 @@
       "minSocTarget": 25,
       "pvAfterWindow_kWh": 56.86,
       "loadAfterWindow_kWh": 4.5,
-      "projectedSocAtWindowEnd": 90.3,
+      "projectedSocAtWindowEnd": 90.6,
       "requiredSocAtWindowEnd": 25,
-      "minSocWithoutCharge": 90.3,
+      "minSocWithoutCharge": 90.6,
       "peakSocWithoutCharge": 100.0,
       "pvSlotsAfterWindow_kWh": [
         0.176,
@@ -97,7 +97,7 @@
         0.127
       ],
       "gridImportAfterWindow_kWh": 0.0,
-      "gridExportAfterWindow_kWh": 50.9,
+      "gridExportAfterWindow_kWh": 50.97,
       "gridImportSlotsAfterWindow_kWh": [
         0.0,
         0.0,
@@ -141,7 +141,7 @@
         0.0,
         0.0,
         0.0,
-        0.699,
+        0.778,
         1.561,
         2.288,
         2.285,
@@ -175,18 +175,18 @@
         0.0
       ],
       "gridImportDay_kWh": 0.0,
-      "gridExportDay_kWh": 50.9
+      "gridExportDay_kWh": 50.97
     },
     "worstCase": {
       "minSocTarget": 20,
       "pvAfterWindow_kWh": 42.64,
       "loadAfterWindow_kWh": 15.67,
-      "projectedSocAtWindowEnd": 71.1,
+      "projectedSocAtWindowEnd": 72.1,
       "requiredSocAtWindowEnd": 23,
-      "minSocWithoutCharge": 68.8,
+      "minSocWithoutCharge": 69.8,
       "peakSocWithoutCharge": 100.0,
       "gridImportAfterWindow_kWh": 0.0,
-      "gridExportAfterWindow_kWh": 23.76,
+      "gridExportAfterWindow_kWh": 24.03,
       "gridImportSlotsAfterWindow_kWh": [
         0.0,
         0.0,
@@ -233,11 +233,11 @@
         0.0,
         0.0,
         0.0,
-        0.242,
+        0.317,
         0.677,
         0.681,
         1.083,
-        1.745,
+        1.933,
         2.234,
         2.236,
         2.214,
@@ -264,7 +264,7 @@
         0.0
       ],
       "gridImportDay_kWh": 0.0,
-      "gridExportDay_kWh": 23.76
+      "gridExportDay_kWh": 24.03
     }
   },
   "forecastFetchedAt": "2026-12-28T11:01:28Z",
