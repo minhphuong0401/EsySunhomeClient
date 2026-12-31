@@ -1,5 +1,5 @@
 {
-  "generatedAt": "2026-12-31T17:46:17Z",
+  "generatedAt": "2026-12-31T18:01:25Z",
   "dryRun": true,
   "decision": "no_charge",
   "targetSoc": null,
@@ -16,9 +16,9 @@
       "minSocTarget": 25,
       "pvAfterWindow_kWh": 62.25,
       "loadAfterWindow_kWh": 4.46,
-      "projectedSocAtWindowEnd": 89.7,
+      "projectedSocAtWindowEnd": 90.0,
       "requiredSocAtWindowEnd": 25,
-      "minSocWithoutCharge": 89.7,
+      "minSocWithoutCharge": 90.0,
       "peakSocWithoutCharge": 100.0,
       "pvSlotsAfterWindow_kWh": [
         0.163,
@@ -97,7 +97,7 @@
         0.123
       ],
       "gridImportAfterWindow_kWh": 0.0,
-      "gridExportAfterWindow_kWh": 56.13,
+      "gridExportAfterWindow_kWh": 56.21,
       "gridImportSlotsAfterWindow_kWh": [
         0.0,
         0.0,
@@ -141,8 +141,8 @@
         0.0,
         0.0,
         0.0,
-        0.683,
-        1.655,
+        0.734,
+        1.683,
         2.487,
         2.483,
         3.18,
@@ -151,7 +151,7 @@
         3.632,
         3.76,
         3.759,
-        3.492,
+        3.491,
         3.49,
         3.406,
         3.405,
@@ -179,12 +179,12 @@
       "minSocTarget": 20,
       "pvAfterWindow_kWh": 46.69,
       "loadAfterWindow_kWh": 5.05,
-      "projectedSocAtWindowEnd": 89.6,
+      "projectedSocAtWindowEnd": 89.9,
       "requiredSocAtWindowEnd": 21,
-      "minSocWithoutCharge": 89.5,
+      "minSocWithoutCharge": 89.8,
       "peakSocWithoutCharge": 100.0,
       "gridImportAfterWindow_kWh": 0.0,
-      "gridExportAfterWindow_kWh": 40.16,
+      "gridExportAfterWindow_kWh": 40.24,
       "gridImportSlotsAfterWindow_kWh": [
         0.0,
         0.0,
@@ -229,7 +229,7 @@
         0.0,
         0.0,
         0.22,
-        0.567,
+        0.646,
         1.823,
         1.819,
         2.337,
@@ -263,15 +263,13 @@
       ]
     }
   },
-  "forecastFetchedAt": "2026-12-31T16:45:57Z",
+  "forecastFetchedAt": "2026-12-31T18:01:25Z",
   "loadHistoryDays": 29,
   "fullLoadHistoryDays": 27,
   "dailyLoad_kWh": {
     "expected": 5.96,
     "worstCase": 6.75
   },
-  "warnings": [
-    "PV forecast refresh failed (HTTP Error 429: Too Many Requests); using forecast fetched at 2026-12-31T16:45:57Z."
-  ],
+  "warnings": [],
   "trigger": "scheduled"
 }
