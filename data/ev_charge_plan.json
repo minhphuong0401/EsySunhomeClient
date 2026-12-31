@@ -1,8 +1,8 @@
 {
-  "generatedAt": "2026-12-30T23:37:45.576320Z",
+  "generatedAt": "2026-12-31T01:37:45.132696Z",
   "dryRun": true,
   "vehicleSoc": 81.0,
-  "vehicleFetchedAt": "2026-12-30T23:37:45.454541Z",
+  "vehicleFetchedAt": "2026-12-31T01:37:45.028822Z",
   "consumption50km_kWhPer100km": 15.8,
   "minimumSoc": 20,
   "tomorrow": {
@@ -30,12 +30,6 @@
     "source": "forecast solar surplus after house and home battery",
     "slots": [
       {
-        "start": "2026-12-31T02:30:00Z",
-        "end": "2026-12-31T03:00:00Z",
-        "currentA": 9,
-        "energyFromSolar_kWh": 1.035
-      },
-      {
         "start": "2026-12-31T03:00:00Z",
         "end": "2026-12-31T03:30:00Z",
         "currentA": 15,
@@ -44,25 +38,37 @@
       {
         "start": "2026-12-31T03:30:00Z",
         "end": "2026-12-31T04:00:00Z",
-        "currentA": 15,
-        "energyFromSolar_kWh": 1.725
+        "currentA": 18,
+        "energyFromSolar_kWh": 2.07
       },
       {
         "start": "2026-12-31T04:00:00Z",
         "end": "2026-12-31T04:30:00Z",
-        "currentA": 11,
-        "energyFromSolar_kWh": 1.265
+        "currentA": 10,
+        "energyFromSolar_kWh": 1.15
       },
       {
         "start": "2026-12-31T04:30:00Z",
         "end": "2026-12-31T05:00:00Z",
-        "currentA": 11,
-        "energyFromSolar_kWh": 1.265
+        "currentA": 10,
+        "energyFromSolar_kWh": 1.15
+      },
+      {
+        "start": "2026-12-31T05:00:00Z",
+        "end": "2026-12-31T05:30:00Z",
+        "currentA": 6,
+        "energyFromSolar_kWh": 0.69
+      },
+      {
+        "start": "2026-12-31T05:30:00Z",
+        "end": "2026-12-31T06:00:00Z",
+        "currentA": 6,
+        "energyFromSolar_kWh": 0.69
       }
     ],
-    "energyFromSolar_kWh": 7.01,
-    "opportunityCost_AUD": 0.28,
-    "socAfterCharge": 95.0,
+    "energyFromSolar_kWh": 7.47,
+    "opportunityCost_AUD": 0.3,
+    "socAfterCharge": 96.0,
     "estimatedNextDayKm": 30,
     "requiredSocForNextThreeDays": 51.6,
     "remainingEnergyBeforeNextNight_kWh": 0
