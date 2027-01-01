@@ -1,5 +1,5 @@
 {
-  "generatedAt": "2027-01-01T11:46:07Z",
+  "generatedAt": "2027-01-01T12:01:20Z",
   "dryRun": true,
   "decision": "no_charge",
   "targetSoc": null,
@@ -16,9 +16,9 @@
       "minSocTarget": 25,
       "pvAfterWindow_kWh": 55.38,
       "loadAfterWindow_kWh": 4.46,
-      "projectedSocAtWindowEnd": 87.4,
+      "projectedSocAtWindowEnd": 87.7,
       "requiredSocAtWindowEnd": 25,
-      "minSocWithoutCharge": 87.4,
+      "minSocWithoutCharge": 87.7,
       "peakSocWithoutCharge": 100.0,
       "pvSlotsAfterWindow_kWh": [
         0.159,
@@ -93,11 +93,11 @@
         0.131,
         0.128,
         0.126,
-        0.13,
+        0.129,
         0.123
       ],
       "gridImportAfterWindow_kWh": 0.0,
-      "gridExportAfterWindow_kWh": 48.66,
+      "gridExportAfterWindow_kWh": 48.74,
       "gridImportSlotsAfterWindow_kWh": [
         0.0,
         0.0,
@@ -142,7 +142,7 @@
         0.0,
         0.0,
         0.617,
-        0.895,
+        0.974,
         2.408,
         2.403,
         2.881,
@@ -175,18 +175,18 @@
         0.0
       ],
       "gridImportDay_kWh": 0.0,
-      "gridExportDay_kWh": 48.66
+      "gridExportDay_kWh": 48.74
     },
     "worstCase": {
       "minSocTarget": 20,
       "pvAfterWindow_kWh": 41.54,
       "loadAfterWindow_kWh": 5.05,
-      "projectedSocAtWindowEnd": 86.4,
+      "projectedSocAtWindowEnd": 86.7,
       "requiredSocAtWindowEnd": 21,
-      "minSocWithoutCharge": 86.3,
+      "minSocWithoutCharge": 86.6,
       "peakSocWithoutCharge": 100.0,
       "gridImportAfterWindow_kWh": 0.0,
-      "gridExportAfterWindow_kWh": 34.17,
+      "gridExportAfterWindow_kWh": 34.25,
       "gridImportSlotsAfterWindow_kWh": [
         0.0,
         0.0,
@@ -232,7 +232,7 @@
         0.0,
         0.171,
         0.171,
-        1.203,
+        1.282,
         1.758,
         2.113,
         2.113,
@@ -264,10 +264,10 @@
         0.0
       ],
       "gridImportDay_kWh": 0.0,
-      "gridExportDay_kWh": 34.17
+      "gridExportDay_kWh": 34.25
     }
   },
-  "forecastFetchedAt": "2027-01-01T11:01:15Z",
+  "forecastFetchedAt": "2027-01-01T12:01:20Z",
   "loadHistoryDays": 29,
   "fullLoadHistoryDays": 27,
   "dailyLoad_kWh": {
