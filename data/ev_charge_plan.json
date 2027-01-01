@@ -1,8 +1,8 @@
 {
-  "generatedAt": "2027-01-01T19:37:32.799962Z",
+  "generatedAt": "2027-01-01T23:37:43.662109Z",
   "dryRun": true,
   "vehicleSoc": 80.0,
-  "vehicleFetchedAt": "2027-01-01T19:37:32.624910Z",
+  "vehicleFetchedAt": "2027-01-01T23:37:43.539848Z",
   "consumption50km_kWhPer100km": 15.8,
   "minimumSoc": 20,
   "tomorrow": {
